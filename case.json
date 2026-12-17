@@ -1,0 +1,16 @@
+[
+  "Support desk and SLA triage",
+  "Assign queues by fault code (1 posting, 2 receipt, 3 pricing, other integration). Escalate unresolved incidents past their priority target. Zero resolution minutes means open.",
+  [
+    "fault",
+    "priority",
+    "age_minutes",
+    "resolution_minutes"
+  ],
+  [
+    2,
+    1,
+    90,
+    0
+  ]
+]
